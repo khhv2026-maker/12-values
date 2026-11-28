@@ -1,0 +1,8 @@
+{
+  "name": "Remix 12 GIÁ TRỊ",
+  "description": "12 GIÁ TRỊ – Hiểu mình, Hiểu người, Chọn cách sống. Nền tảng rèn luyện nhận thức hành vi và phản tư giá trị sống cho người trẻ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
